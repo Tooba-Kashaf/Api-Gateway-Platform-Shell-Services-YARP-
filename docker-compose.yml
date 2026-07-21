@@ -1,0 +1,110 @@
+# End-to-end demo stack:
+#   client → gateway (authn + route) → documents (authz + business + outbox)
+#          → rabbitmq → auditworker (append-only, hash-chained audit log)
+#
+#   docker compose up --build
+#
+# The JWT signing key is a SHARED SECRET here only because it's a self-contained
+# demo (HS256). In production the Identity service holds a private key and the
+# gateway/services validate via its JWKS endpoint (asymmetric) — no shared secret.
+
+x-jwt: &jwt-env
+  Jwt__SigningKey: "super-secret-demo-signing-key-change-me-please-0123456789"
+  Jwt__Issuer: "platform-identity"
+  Jwt__Audience: "platform-api"
+
+services:
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
+      - "5672:5672"     # AMQP
+      - "15672:15672"   # management UI (guest/guest)
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: docs
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  identity:
+    build:
+      context: .
+      args: { PROJECT: Identity }
+    environment:
+      <<: *jwt-env
+    ports:
+      - "5001:8080"
+
+  documents:
+    build:
+      context: .
+      args: { PROJECT: Documents }
+    environment:
+      <<: *jwt-env
+      ConnectionStrings__Documents: "Host=postgres;Database=docs;Username=postgres;Password=postgres"
+      RabbitMq__HostName: "rabbitmq"
+    ports:
+      - "5002:8080"     # direct access for Swagger UI (bypasses the gateway)
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+
+  accounts:
+    build:
+      context: .
+      args: { PROJECT: Accounts }
+    environment:
+      <<: *jwt-env
+      ConnectionStrings__Accounts: "Host=postgres;Database=accounts;Username=postgres;Password=postgres"
+      RabbitMq__HostName: "rabbitmq"
+    ports:
+      - "5004:8080"     # direct access for Swagger UI
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+
+  gateway:
+    build:
+      context: .
+      args: { PROJECT: Gateway }
+    environment:
+      <<: *jwt-env
+    ports:
+      - "8080:8080"     # the public front door (routes from appsettings.json)
+    depends_on:
+      - documents
+      - accounts
+      - identity
+
+  auditworker:
+    build:
+      context: .
+      args: { PROJECT: AuditWorker }
+    environment:
+      RabbitMq__HostName: "rabbitmq"
+      # Its own 'audit' database inside the already-running Postgres container.
+      ConnectionStrings__Audit: "Host=postgres;Database=audit;Username=postgres;Password=postgres"
+    ports:
+      - "5003:8080"     # GET /audit + Swagger
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy

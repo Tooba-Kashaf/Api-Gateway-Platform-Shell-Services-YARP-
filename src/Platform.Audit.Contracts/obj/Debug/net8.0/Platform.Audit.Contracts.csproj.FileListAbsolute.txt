@@ -1,0 +1,11 @@
+D:\yarp api gateway\src\Platform.Audit.Contracts\bin\Debug\net8.0\Platform.Audit.Contracts.deps.json
+D:\yarp api gateway\src\Platform.Audit.Contracts\bin\Debug\net8.0\Platform.Audit.Contracts.dll
+D:\yarp api gateway\src\Platform.Audit.Contracts\bin\Debug\net8.0\Platform.Audit.Contracts.pdb
+D:\yarp api gateway\src\Platform.Audit.Contracts\obj\Debug\net8.0\Platform.Audit.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\yarp api gateway\src\Platform.Audit.Contracts\obj\Debug\net8.0\Platform.Audit.Contracts.AssemblyInfoInputs.cache
+D:\yarp api gateway\src\Platform.Audit.Contracts\obj\Debug\net8.0\Platform.Audit.Contracts.AssemblyInfo.cs
+D:\yarp api gateway\src\Platform.Audit.Contracts\obj\Debug\net8.0\Platform.Audit.Contracts.csproj.CoreCompileInputs.cache
+D:\yarp api gateway\src\Platform.Audit.Contracts\obj\Debug\net8.0\Platform.Audit.Contracts.dll
+D:\yarp api gateway\src\Platform.Audit.Contracts\obj\Debug\net8.0\refint\Platform.Audit.Contracts.dll
+D:\yarp api gateway\src\Platform.Audit.Contracts\obj\Debug\net8.0\Platform.Audit.Contracts.pdb
+D:\yarp api gateway\src\Platform.Audit.Contracts\obj\Debug\net8.0\ref\Platform.Audit.Contracts.dll

@@ -1,0 +1,287 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\yarp api gateway\\src\\Documents\\Documents.csproj": {}
+  },
+  "projects": {
+    "D:\\yarp api gateway\\src\\Documents\\Documents.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\yarp api gateway\\src\\Documents\\Documents.csproj",
+        "projectName": "Documents",
+        "projectPath": "D:\\yarp api gateway\\src\\Documents\\Documents.csproj",
+        "packagesPath": "C:\\Users\\Tooba Kashaf\\.nuget\\packages\\",
+        "outputPath": "D:\\yarp api gateway\\src\\Documents\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Tooba Kashaf\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\yarp api gateway\\src\\Platform.Audit.Contracts\\Platform.Audit.Contracts.csproj": {
+                "projectPath": "D:\\yarp api gateway\\src\\Platform.Audit.Contracts\\Platform.Audit.Contracts.csproj"
+              },
+              "D:\\yarp api gateway\\src\\Platform.Audit.Outbox\\Platform.Audit.Outbox.csproj": {
+                "projectPath": "D:\\yarp api gateway\\src\\Platform.Audit.Outbox\\Platform.Audit.Outbox.csproj"
+              },
+              "D:\\yarp api gateway\\src\\Platform.Authorization\\Platform.Authorization.csproj": {
+                "projectPath": "D:\\yarp api gateway\\src\\Platform.Authorization\\Platform.Authorization.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[8.0.4, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.422/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\yarp api gateway\\src\\Platform.Audit.Contracts\\Platform.Audit.Contracts.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\yarp api gateway\\src\\Platform.Audit.Contracts\\Platform.Audit.Contracts.csproj",
+        "projectName": "Platform.Audit.Contracts",
+        "projectPath": "D:\\yarp api gateway\\src\\Platform.Audit.Contracts\\Platform.Audit.Contracts.csproj",
+        "packagesPath": "C:\\Users\\Tooba Kashaf\\.nuget\\packages\\",
+        "outputPath": "D:\\yarp api gateway\\src\\Platform.Audit.Contracts\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Tooba Kashaf\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.422/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\yarp api gateway\\src\\Platform.Audit.Outbox\\Platform.Audit.Outbox.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\yarp api gateway\\src\\Platform.Audit.Outbox\\Platform.Audit.Outbox.csproj",
+        "projectName": "Platform.Audit.Outbox",
+        "projectPath": "D:\\yarp api gateway\\src\\Platform.Audit.Outbox\\Platform.Audit.Outbox.csproj",
+        "packagesPath": "C:\\Users\\Tooba Kashaf\\.nuget\\packages\\",
+        "outputPath": "D:\\yarp api gateway\\src\\Platform.Audit.Outbox\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Tooba Kashaf\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\yarp api gateway\\src\\Platform.Audit.Contracts\\Platform.Audit.Contracts.csproj": {
+                "projectPath": "D:\\yarp api gateway\\src\\Platform.Audit.Contracts\\Platform.Audit.Contracts.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "RabbitMQ.Client": {
+              "target": "Package",
+              "version": "[6.8.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.422/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\yarp api gateway\\src\\Platform.Authorization\\Platform.Authorization.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\yarp api gateway\\src\\Platform.Authorization\\Platform.Authorization.csproj",
+        "projectName": "Platform.Authorization",
+        "projectPath": "D:\\yarp api gateway\\src\\Platform.Authorization\\Platform.Authorization.csproj",
+        "packagesPath": "C:\\Users\\Tooba Kashaf\\.nuget\\packages\\",
+        "outputPath": "D:\\yarp api gateway\\src\\Platform.Authorization\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Tooba Kashaf\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.422/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

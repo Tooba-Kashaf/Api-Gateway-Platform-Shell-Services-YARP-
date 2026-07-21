@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Platform.Authorization/1.0.0": {
+        "runtime": {
+          "Platform.Authorization.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Platform.Authorization/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

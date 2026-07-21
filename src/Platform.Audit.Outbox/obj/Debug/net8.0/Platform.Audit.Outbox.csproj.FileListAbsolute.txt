@@ -1,0 +1,15 @@
+D:\yarp api gateway\src\Platform.Audit.Outbox\bin\Debug\net8.0\Platform.Audit.Outbox.deps.json
+D:\yarp api gateway\src\Platform.Audit.Outbox\bin\Debug\net8.0\Platform.Audit.Outbox.dll
+D:\yarp api gateway\src\Platform.Audit.Outbox\bin\Debug\net8.0\Platform.Audit.Outbox.pdb
+D:\yarp api gateway\src\Platform.Audit.Outbox\bin\Debug\net8.0\Platform.Audit.Contracts.dll
+D:\yarp api gateway\src\Platform.Audit.Outbox\bin\Debug\net8.0\Platform.Audit.Contracts.pdb
+D:\yarp api gateway\src\Platform.Audit.Outbox\obj\Debug\net8.0\Platform.Audit.Outbox.csproj.AssemblyReference.cache
+D:\yarp api gateway\src\Platform.Audit.Outbox\obj\Debug\net8.0\Platform.Audit.Outbox.GeneratedMSBuildEditorConfig.editorconfig
+D:\yarp api gateway\src\Platform.Audit.Outbox\obj\Debug\net8.0\Platform.Audit.Outbox.AssemblyInfoInputs.cache
+D:\yarp api gateway\src\Platform.Audit.Outbox\obj\Debug\net8.0\Platform.Audit.Outbox.AssemblyInfo.cs
+D:\yarp api gateway\src\Platform.Audit.Outbox\obj\Debug\net8.0\Platform.Audit.Outbox.csproj.CoreCompileInputs.cache
+D:\yarp api gateway\src\Platform.Audit.Outbox\obj\Debug\net8.0\Platform.E4F5272E.Up2Date
+D:\yarp api gateway\src\Platform.Audit.Outbox\obj\Debug\net8.0\Platform.Audit.Outbox.dll
+D:\yarp api gateway\src\Platform.Audit.Outbox\obj\Debug\net8.0\refint\Platform.Audit.Outbox.dll
+D:\yarp api gateway\src\Platform.Audit.Outbox\obj\Debug\net8.0\Platform.Audit.Outbox.pdb
+D:\yarp api gateway\src\Platform.Audit.Outbox\obj\Debug\net8.0\ref\Platform.Audit.Outbox.dll

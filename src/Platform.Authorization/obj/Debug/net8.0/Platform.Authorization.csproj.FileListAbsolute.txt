@@ -1,0 +1,11 @@
+D:\yarp api gateway\src\Platform.Authorization\bin\Debug\net8.0\Platform.Authorization.deps.json
+D:\yarp api gateway\src\Platform.Authorization\bin\Debug\net8.0\Platform.Authorization.dll
+D:\yarp api gateway\src\Platform.Authorization\bin\Debug\net8.0\Platform.Authorization.pdb
+D:\yarp api gateway\src\Platform.Authorization\obj\Debug\net8.0\Platform.Authorization.GeneratedMSBuildEditorConfig.editorconfig
+D:\yarp api gateway\src\Platform.Authorization\obj\Debug\net8.0\Platform.Authorization.AssemblyInfoInputs.cache
+D:\yarp api gateway\src\Platform.Authorization\obj\Debug\net8.0\Platform.Authorization.AssemblyInfo.cs
+D:\yarp api gateway\src\Platform.Authorization\obj\Debug\net8.0\Platform.Authorization.csproj.CoreCompileInputs.cache
+D:\yarp api gateway\src\Platform.Authorization\obj\Debug\net8.0\Platform.Authorization.dll
+D:\yarp api gateway\src\Platform.Authorization\obj\Debug\net8.0\refint\Platform.Authorization.dll
+D:\yarp api gateway\src\Platform.Authorization\obj\Debug\net8.0\Platform.Authorization.pdb
+D:\yarp api gateway\src\Platform.Authorization\obj\Debug\net8.0\ref\Platform.Authorization.dll

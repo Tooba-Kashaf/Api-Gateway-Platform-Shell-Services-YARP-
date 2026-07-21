@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "j4hWNNP5EOi3Qj0PpylLiYmfBCvPH9WVIG7R4jtQkB4=",
+  "Source": "AuditWorker",
+  "BasePath": "_content/AuditWorker",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
